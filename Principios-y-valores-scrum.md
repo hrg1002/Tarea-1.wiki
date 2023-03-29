@@ -1,30 +1,30 @@
 # Principios
-## Resumen 
-## Glosario
-## Preguntas
-## Respuestas
+## Resumen
+## Diagrama conceptual 
 
 # Valores 
-## Resumen 
-## Glosario
-## Preguntas
-## Respuestas
+## Resumen
+## Diagrama conceptual 
+
 # Las personas y sus roles
+## Resumen
+## Diagrama conceptual 
 
 # Artefactos 
-## Resumen 
-## Glosario
-## Preguntas
-## Respuestas
+## Resumen
+## Diagrama conceptual 
 
 #Eventos
 ## Resumen 
-## Glosario
-## Preguntas
-## Respuestas
+## Diagrama conceptual 
 
 #Practicas para flexibilizar scrum 
-## Resumen 
-## Glosario
+## Resumen
+## Diagrama conceptual 
+
+
+# Comunes 
 ## Preguntas
 ## Respuestas
+## Glosario de términos 
+
