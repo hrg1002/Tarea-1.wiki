@@ -1,5 +1,6 @@
 # Comprometidos e implicaciones 
 ## Resumen 
+holaholahola
 ## Diagrama conceptual 
 
 # Roles
