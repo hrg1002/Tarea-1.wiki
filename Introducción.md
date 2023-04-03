@@ -55,3 +55,4 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 ## Preguntas
 ## Respuestas
 ## Glosario de términos 
+desarrollo, trabajo,  conocimiento, gestión predictiva, gestión evolutiva, gestión ágil, ingeniería concurrente, herramientas
