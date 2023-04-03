@@ -24,6 +24,7 @@ Gestión evolutiva, la finalidad que presenta es entregar lo antes posible un pr
 
 # **Diferenciando prácticas de principios y valores**
 ## Resumen
+Para comenzar a trabajar con cualquier herramienta es necesario comprender y saber cómo funciona, como en este caso hemos hecho con escrum. El primer capítulo del libro desarrolla los recursos más frecuentes del scrum, en esta segunda parte se explica cómo usar lo definitivamente de forma más profesional. 
 ## Diagrama Conceptual
 
 # Común
