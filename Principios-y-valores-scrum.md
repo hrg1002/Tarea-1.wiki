@@ -47,6 +47,18 @@ Las personas forman una parte integra de la creación de un producto de calidad.
 
 # Artefactos 
 ## Resumen
+Facilitan el desarrollo de los principios ágiles:
+PILA DEL PRODUCTO.
+1. Asume variabilidad del entorno de negocio del cliente y centra esfuerzos en historias con mayor valor según las circunstancias.
+2. Esta pila hace posible el desarrollo iterativo porque es un documento vivo, que permite cambios en las historias y en su prioridad.
+3. Es un radiador de información donde el propietario y el equipo comparten la visión del producto.
+PILA DEL SPRINT
+1. Artefacto que delimita el trabajo de un incremento y marca el pulso del avance
+2. Sirve además también como herramienta de comunicación interna para el equipo (permite conocer el estado del sprint rápidamente)
+INCREMENTO
+1. Una parte de producto terminada y lista para usarse al final de cada sprint permite comprobar si se genera valor.
+2. Se entregan los incrementos para ayudar a marcar el ritmo del avance.
+
 ## Diagrama conceptual 
 
 #Eventos
