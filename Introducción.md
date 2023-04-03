@@ -2,14 +2,14 @@
 ## Resumen
 La gestión ágil surge como opuesto a la gestión predictiva. Mientras la gestión predictiva se fundamenta en la planificación, el calculo de presupuesto y los plazos de entrega marcados; la planificación ágil consta de la producción de resultados tangibles en el menor tiempo posible y que permitan responder a tiempo a los cambios. Esta nueva forma de gestión surge con las nuevas tecnologías dado que muchos de los productos que se generan son de origen informático como apps o largometrajes que permiten el ajuste del producto sobre la marcha y el ensayo empírico sobre este.  Debido a esta nueva forma de planificación de proyectos es que surgen las empresas basadas en el conocimiento y no tanto en las herramientas y procesos que presentan un entorno de trabajo totalmente diferente al de las empresas de gestión predictiva. Básicamente todo esta nueva forma de gestión surge dada la existencia de un mercado donde conviene sacar el producto nuevo rápidamente y desarrollar de forma continua su valor.
 
-Este procedimiento surge en 1968 cuando la OTAN decidio analizar los problemas de la programacion y se decide crear una disciplina nueva llamada ingenieria del software donde se pudiera tratar la necesidad de renovacion constante del software la cual se basaba en dos fundamentos clave que son: la ingenieria de procesos lacual se basa en valorar el proceso para garantiza un resultado de calidad mas que en el personal; y en la gestion predictiva que valoraba garantizar el cumplimiento de agendas y procedimientos. Durante la evolucion de esta practica se aprecio rapidamente que no funiconaba como se preveeia; por tanto finalmente desde 2005 aproxidamente se fue cambiando dicho modelo gradualmente por uno donde no hubiera planificacion predictiva y donde se valorara mas el conocimiento de la persona que la tecnologia y los procesos empleados.
+Este procedimiento surge en 1968 cuando la OTAN decidió analizar los problemas de la programación y se decide crear una disciplina nueva llamada ingeniería del software donde se pudiera tratar la necesidad de renovación constante del software la cual se basaba en dos fundamentos clave que son: la ingeniería de procesos la cual se basa en valorar el proceso para garantiza un resultado de calidad mas que en el personal; y en la gestión predictiva que valoraba garantizar el cumplimiento de agendas y procedimientos. Durante la evolución de esta practica se aprecio rápidamente que no funcionaba como se preveía; por tanto finalmente desde 2005 aproximadamente se fue cambiando dicho modelo gradualmente por uno donde no hubiera planificación predictiva y donde se valorara mas el conocimiento de la persona que la tecnología y los procesos empleados.
 
 
 ## Diagrama Conceptual
 
 # **El Manifiesto Ágil**
 ## Resumen
-En 2001 se nombro y valoro como nueva forma de gestion los metodos agiles entre un grupo de profesionales del software los cuales pretendian encontrar una alternativa a los procesos de planificacion del software ya que los consideraban pesados, rigidos y malfuncionales. En dicha reunion se acordaron cuatro postulados y doce principios que definieron lo que actualmente se denomina manifiesto agil.
+En 2001 se nombro y valoro como nueva forma de gestion los metodos agiles entre un grupo de profesionales del software los cuales pretendian encontrar una alternativa a los procesos de planificacion del software ya que los consideraban pesados, rigidos y malfuncionales. En dicha reunion se acordaron cuatro postulados y doce principios que definieron lo que actualmente se denomina manifiesto agil. 
 
 El primer postulado constaba de valorar mas a los individuos y su interaccion que a los procesos y las herramientas. Estaba considerado como el postulado base y el mas importante dado que el desarrollo agil tiene como principio que los procesos sean solo una ayuda y un soporte para guiar el trabajo creativo e innovador de las personas ya que su conocimiento son el verdadero pilar de esta forma de proceder.
 El segundo postulado proponia valorar mas el software que funciona que la documentacion exhaustiva es decir que la documentacion innecesaria se consideraba inutil dado que se propone partir de una base donde se usa como modelo un producto ya existente funcional y documentarse para completarlo solo lo suficiente para darle mas valor al software en si.
@@ -17,10 +17,10 @@ El tercer postulado valoraba mas la colaboracion con el cliente que la negociaci
 Y el cuarto postulado constaba de valorar mas la respuesta al cambio que el seguimiento de un plan ya que la gestion agil valora la anticipacion, la adaptacion y la capacidad de respuesta antes que la planificacion, el control y la capacidad de seguimiento.
 
 Los 12 principios del manifiesto frágil establecen que:
-La principal prioridad es satisfacer al cliente a traves de la entrega temprana y continua;
-El cambio se prioriza como ventaja competitiva para el cliente dado que mejoran los procesos agiles;
-Entregar frecuentemente software funcional en periodos breves;
-Se debe trabajar de forma colaborativa y cotidiana entre todos los componentes del equipo;
+La principal prioridad es satisfacer al cliente a traves de la entrega temprana y continua; 
+El cambio se prioriza como ventaja competitiva para el cliente dado que mejoran los procesos agiles; 
+Entregar frecuentemente software funcional en periodos breves; 
+Se debe trabajar de forma colaborativa y cotidiana entre todos los componentes del equipo; 
 Los proyectos se construyen en torno a los individuos motivados y creativos brindandoles apoyo, respaldo y confianza;
 La comunicion debe ser cara a cara debido a que es la forma mas eficiente y clara;
 El software que funciona es la principal medida del progreso;
@@ -31,7 +31,7 @@ Los equipos que se autoorganizan producen mejores arquitecturas y diseños;
 El equipo se autoregula sobre su conducta y efectividad en intervalos regulares.
 
 Finalmente se acuño el termino Scrum como un modelo de desarrollo agil caracterizado por equipos autónomos y autogestionados que comparten conocimiento, una estrategia de desarrollo incremental, resultados basados en la calidad del resultado en el conocimiento de las personas y su creatividad, y por solapar las diferentes fases del desarrollo. Aunque el termino Scrum proviene del rugby para definir a un tipo de formacion; a nivel de desarrollo se empezo a usar en japon en los 80 para comparar su froma de trabajo con dicha formacion de rugby para posteriormente en el 95 aplicarse al software.
-Actualmente no existe forma de determinar lo que es un Scrum dado que este concepto esta en constante evolucion aunque mantiene sus practicas originales.  
+Actualmente no existe forma de determinar lo que es un Scrum dado que este concepto esta en constante evolucion aunque mantiene sus practicas originales.    
 
 ## Diagrama Conceptual
 
