@@ -37,6 +37,12 @@ El apoyo de la empresa a los trabajadores es crucial para fomentar una cultura p
 
 # Las personas y sus roles
 ## Resumen
+Las personas forman una parte integra de la creación de un producto de calidad. Sin trabajadores especializados, responsables, y eficaces, el producto final no sería del calibre necesario. Por eso los principios y valores de otros apartados son imprescindibles. En el caso de las personas los valores son más relevantes, y en caso de sus roles son más relevantes los principios.
+ 	Sera encargado de cumplir las expectativas y necesidades del cliente, además de asegurarse continuamente del valor del producto, y su entrega temprana.
+	Los desarrolladores se responsabilizan de asegurar un ritmo de trabajo sostenible, y de la calidad del producto. A su vez, deben revisar el producto continuamente para realizar mejorías en el proyecto y garantizar que cumpla los requisitos necesarios.
+	Scrum máster asegura que el marco scrum funcione, controla las reuniones scrum diarias, e identifica y resuelve errores que surgen en el scrum. De esta manera, colabora en mantener un ritmo. El uso de scrum master es especialmente recomendable con un equipo con poca experiencia con scrum, o en grandes empresas con cambios de roles frecuentes, ya que facilita todo tipo de comunicación y temas relacionados entre desarrolladores o equipos.
+
+
 ## Diagrama conceptual 
 
 # Artefactos 
