@@ -65,6 +65,22 @@ INCREMENTO
 
 # Eventos
 ## Resumen 
+SPRINT
+1. El ritmo de avance en interacciones breves facilita el reflexionar que hitos necesitan mejorarse en cualquier ámbito
+2. Unidad básica de tiempo durante la que se construye un incremento, por tanto sobre lo que gira todo el desarrollo
+3. Marca el pulso del avance
+4. Permite identificar rápidamente los impedimentos
+5. Permite predecir la frecuencia de reuniones y de fechas de entrega además de sincronizar trabajo de varios equipos
+REUNION DE PLANIFICACION DEL SPRINT
+1. Durante la cual el equipo y el producto owner colaboran de forma directa, compartiendo cada visión del producto
+SCRUM DIARIO
+1. Reunión en la que el equipo comparte el estado actual del trabajo, aporta ideas y resuelve impedimentos
+REVISION DEL SPRINT
+1. El equipo vuelve a colaborar directamente con el propietario del producto.
+2. Reunión donde se analiza el incremento generado que ayuda a sacar conclusiones y perfilar el siguiente sprint
+RETROSPECTIVA DEL SPRINT
+1.  Donde se analizan los métodos de trabajo empleados para decidir que mantener, modificar o eliminar.
+
 ## Diagrama conceptual 
 
 # Practicas para flexibilizar scrum 
