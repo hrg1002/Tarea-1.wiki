@@ -61,7 +61,6 @@ PILA DEL SPRINT
 INCREMENTO
 1. Una parte de producto terminada y lista para usarse al final de cada sprint permite comprobar si se genera valor.
 2. Se entregan los incrementos para ayudar a marcar el ritmo del avance.
-
 ## Diagrama conceptual 
 
 #Eventos
