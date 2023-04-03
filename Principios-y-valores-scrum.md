@@ -30,6 +30,7 @@ Se denomina cultura de la empresa a la forma de dirigir y organizarse. Estas car
 4.	Confianza
 5.	Estructura sin jerarquía
 6.	Propósito común
+
 El apoyo de la empresa a los trabajadores es crucial para fomentar una cultura positiva. Esto implica aportar los recursos necesarios.
 
 ## Diagrama conceptual 
