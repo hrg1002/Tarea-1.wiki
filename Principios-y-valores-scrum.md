@@ -23,6 +23,15 @@ El producto final se basa en los conocimientos y eficiencia de los desarrollador
 
 # Valores 
 ## Resumen
+Se denomina cultura de la empresa a la forma de dirigir y organizarse. Estas características serán las que luego se traducirán a un proyecto desarrollado en un tiempo ideal o atrasado. Se trabaja con los siguientes valores:
+1.	Asertividad
+2.	Valoración de talento
+3.	Claridad
+4.	Confianza
+5.	Estructura sin jerarquía
+6.	Propósito común
+El apoyo de la empresa a los trabajadores es crucial para fomentar una cultura positiva. Esto implica aportar los recursos necesarios.
+
 ## Diagrama conceptual 
 
 # Las personas y sus roles
