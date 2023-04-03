@@ -53,6 +53,10 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 
 # Común
 ## Preguntas
+1.¿Tras haber leído/ estudiado las diferentes herramientas para usar scrum cual te parece la más importante a la hora de realizar un proyecto?
+
+2.¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
+
 ## Respuestas
 ## Glosario de términos 
 desarrollo, trabajo,  conocimiento, gestión predictiva, gestión evolutiva, gestión ágil, ingeniería concurrente, herramientas
