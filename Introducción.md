@@ -13,6 +13,13 @@ Este procedimiento surge en 1968 cuando la OTAN decidio analizar los problemas d
 
 # **Desmontando la gestión de proyectos**
 ## Resumen
+Desmontando la gestión de proyectos nace de la idea de mejorar la calidad y eficiencia de los proyectos, profundizando en las ideas que engloban este concepto. Existen tres conceptos y dos modelos de gestión, siendo ellos: el desarrollo, trabajo y conocimiento, además de gestión predictiva y gestión evolutiva. 
+El desarrollo del proyecto, lo localizamos de dos formas, completo e incremental. En el  completo, esta toda la información del proyecto desde el inicio. Por otro lado en el incremental, no se encuentra la información de lo que se desea obtener desde el inicio, existiendo del mismo dos formas distintas de conseguir el objetivo. El desarrollo incremental continuo, se basa en un flujo continuo de desarrollo y el desarrollo incremental iterativo, se emplean técnicas de prefijación de tiempos. 
+La forma del trabajo también esta detallada de dos modos. El trabajo secuencial, se basa en dividir el trabajo en fases, comenzado la siguiente cuando finaliza la anterior y el trabajo concurrente, se trabajan varias fases al mismo tiempo. 
+El conocimiento se basa en dos producciones, la primera es los procesos donde el conocimiento es explícito y en las personas, donde el cocimiento es táctico, la calidad del resultado depende de las personas que forman el proyecto.  Siendo los dos lenguajes muy distintos a la hora de comunicarse y trasmitirse, el táctico es personal y difícil de comunicar mientras que el explícito, no es personal y no es difícil de comunicar.
+La ingeniera secuencial, presenta como finalidad resultados perceptibles.  Son proyectos que cumple en el plazo y en los recursos empleados.
+Gestión evolutiva, la finalidad que presenta es entregar lo antes posible un producto que sea viable, para ir mejorándolo de forma continua. Puede llevarse a cabo a través de la ingeniera concurrente, emplea recursos propios de la gestión ágil y se centra en la calidad de los procesos o la agilidad, que reduce las tareas administrativo-burocráticas, son propias de las empresas del conocimiento y se centra en el conocimiento táctico de las personas, la cultura y el talento. 
+
 ## Diagrama Conceptual
 
 # **Diferenciando prácticas de principios y valores**
