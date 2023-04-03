@@ -53,9 +53,13 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 
 # Común
 ## Preguntas
-1.¿Tras haber leído/ estudiado las diferentes herramientas para usar scrum cual te parece la más importante a la hora de realizar un proyecto?
+1.¿Qué impulso a que se desarrollase la idea de la gestión ágil?
 
-2.¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
+2.¿Cómo definirías en conjunto que son los 12 principios del manifiesto ágil?
+
+3.¿Tras haber leído/ estudiado las diferentes herramientas para usar scrum cual te parece la más importante a la hora de realizar un proyecto?
+
+4.¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
 
 ## Respuestas
 ## Glosario de términos 
