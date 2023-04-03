@@ -63,11 +63,11 @@ INCREMENTO
 2. Se entregan los incrementos para ayudar a marcar el ritmo del avance.
 ## Diagrama conceptual 
 
-#Eventos
+# Eventos
 ## Resumen 
 ## Diagrama conceptual 
 
-#Practicas para flexibilizar scrum 
+# Practicas para flexibilizar scrum 
 ## Resumen
 ## Diagrama conceptual 
 
