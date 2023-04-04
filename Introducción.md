@@ -63,4 +63,4 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 
 ## Respuestas
 ## Glosario de términos 
-desarrollo, trabajo,  conocimiento, gestión predictiva, gestión evolutiva, gestión ágil, ingeniería concurrente, herramientas, paradigma conformista, paradigma logro, paradigma pluralista, paradigma evolutivo, compatibilidad, estrategia
+desarrollo, trabajo,  conocimiento, gestión predictiva, gestión evolutiva, gestión ágil, ingeniería concurrente, herramientas, paradigma conformista, paradigma logro, paradigma pluralista, paradigma evolutivo, compatibilidad, estrategia, paradigma cultural
