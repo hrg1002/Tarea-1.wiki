@@ -17,7 +17,7 @@ Hay dos diferencias respecto a las responsabilidades:
 
 # Artefactos
 ## Resumen 
-Los artefactos son las herramientas para construir. ´
+Los artefactos son las herramientas de construir. ´
 Podemos destacar 3:
 - __Pila del producto:__ registra y prioriza los requisitos desde la visión del cliente.
 Es un inventario dinámico de funcionalidades, mejoras, tecnología y correcciones de errores que deben incorporarse al producto a través de sucesivos sprints. Representa todo lo que esperan clientes, usuarios y otras partes interesadas. Al comienzo del proyecto, la pila contiene pocos requisitos, que se expandirán y cambiarán a medida que avance el desarrollo. La pila se mantiene y ordena por el propietario del producto en función de su prioridad, y el nivel de detalle de cada historia de usuario es proporcional a su prioridad. Las tareas de priorización, refinamiento y pre-estimación de las historias se realizan antes del sprint, y se realizan de forma colaborativa entre el propietario del producto y los desarrolladores. El objetivo de la pila del producto es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
