@@ -58,8 +58,8 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 
 # Conjunto
 ## Preguntas
-1. ¿Por qué es valioso este sprint?
-2. ¿ Que se puede hacer en el sprint?
+1. ¿Cuál de los tres artefactos expuestos es el más efectivo?
+2. ¿ Se podría suprimir la retrospectiva del sprint en los eventos?
 3. ¿Cómo se va a realizar el trabajo seleccionado ?
 ## Respuestas
 ## Glosario de términos
