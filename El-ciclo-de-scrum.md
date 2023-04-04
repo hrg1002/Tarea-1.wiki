@@ -17,10 +17,24 @@ Hay dos diferencias respecto a las responsabilidades:
 
 # Artefactos
 ## Resumen 
+Los artefactos son las herramientas para construir. ´
+Podemos destacar 3:
+- Pila del producto: registra y prioriza los requisitos desde la visión del cliente.
+Es un inventario dinámico de funcionalidades, mejoras, tecnología y correcciones de errores que deben incorporarse al producto a través de sucesivos sprints. Representa todo lo que esperan clientes, usuarios y otras partes interesadas. Al comienzo del proyecto, la pila contiene pocos requisitos, que se expandirán y cambiarán a medida que avance el desarrollo. La pila se mantiene y ordena por el propietario del producto en función de su prioridad, y el nivel de detalle de cada historia de usuario es proporcional a su prioridad. Las tareas de priorización, refinamiento y pre-estimación de las historias se realizan antes del sprint, y se realizan de forma colaborativa entre el propietario del producto y los desarrolladores. El objetivo de la pila del producto es describir el estado que tendrá el producto en el futuro y que dibuja la visión compartida por el equipo para planificar.
+- Pila del sprint: refleja los requisitos desde la visión de los desarrolladores, y las tareas necesarias para construir las historias de usuario, que se descomponen en unidades de tamaño adecuado para monitorizar el avance. Todo el equipo colabora e indica el esfuerzo que se prevée. Las tareas más difíciles se trocean. La pila proporciona una comunicación visual del estado del avance, que incluya la lista de tareas, la persona responsable y el estado y esfuerzo para completarla.
+- Incremento: resultado de cada sprint en condiciones de ser entregado. Los prototipos, módulos o partes pendientes de pruebas no se consideran incrementos. En idealmente, cada elemento de la pila del producto se refiere a funcionalidades entregables y se produce un incremento en cada iteración/sprint. Sin embargo, el primer sprint suele ser una excepción y se llama "sprint cero". Si la parte desarrollada requiere documentación o procesos de validación y verificación documentados, estos también deben estar completos para considerar el incremento "terminado" o "done". El objetivo del incremento es cumplir con las medidas de calidad requeridas para el producto y no se considera terminado hasta que se cumpla la "definición de hecho" compartida por todo el equipo.
+
+También: 
+- Gráfico de avance: indica trabajo pendiente
+- Gráfico de producto: mide cuánto se ha construido
+- Definition of Ready: define cuándo una historia está lista
+- Definition of Done: criterios para determinar si está terminada una parte del trabajo
+
 ## Diagrama conceptual 
 
 # Eventos
 ## Resumen 
+
 ## Diagrama conceptual 
 
 # Medición y estimación ágil
