@@ -5,6 +5,14 @@ Cuando hay un proyecto en desarrollo, las personas que intervienen pueden difere
 
 # Roles
 ## Resumen 
+Hay tres roles principales en el desarrollo de un producto:
+- Propietario: toma las decisiones del cliente, una única persona. Su responsabilidad es el valor del producto. En empresas suelen ser los responsables de marketing.
+Asume el desarrollo y administración de la pila del producto (decide como será y el orden de construcción) y la exposición de la visión del producto e historias de usuario (conoce el plan, la inversión, las ganancias...). Ha de estar al corriente del mercado.
+- Desarrollador: realiza un incremento de cada sprint. Entre 3 y 9 desarrolladores. Son multifuncionales, aunque pueden estar especializados en áreas concretas.
+Hay dos diferencias respecto a las responsabilidades:
+(1) Grupo de trabajo: las personas tienen asignación específica de tareas. Jefe en común pero cada uno responde de forma individual.
+(2) Equipo: espíritu de colaboración y propósito común. Los desarrolladores se autogestionan para trabajar y responder de forma conjunta. No hay un gestor. Todos familiarizados con scrum.
+- Scrum master: responsable del cumplimiento de las reglas del marco de scrum. Se asegura de que son entendidas por la organización y que se trabaja conforme a ellas. Responsabilidad moderar las reuniones de scrum diarias, gestionar las dificultades, solucionar los impedimentos...
 ## Diagrama conceptual 
 
 # Artefactos
