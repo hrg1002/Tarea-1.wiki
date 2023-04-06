@@ -62,5 +62,6 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 4.¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
 
 ## Respuestas
+1. Durante la crisis del software en 1968 la organización de la OTAN puso de manifiesto la necesidad de cambiar la disciplina que se utilizaba en la gestión de los proyectos hasta entonces. Pero realmente cuando se da el verdadero impulso es en el 2001 con la reunión de un grupo de profesionales del software que acuñaron el termino métodos agiles para definir la nueva forma de trabajar en los proyectos de creación de software y promocionaron su aplicación en estos mediante la creación de unos postulados que ofrecían cambios que mejorarían el sector.   
 ## Glosario de términos 
 desarrollo, trabajo,  conocimiento, gestión predictiva, gestión evolutiva, gestión ágil, ingeniería concurrente, herramientas, paradigma conformista, paradigma logro, paradigma pluralista, paradigma evolutivo, compatibilidad, estrategia, paradigma cultural
