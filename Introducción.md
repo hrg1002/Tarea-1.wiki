@@ -53,13 +53,13 @@ Para comenzar a trabajar con cualquier herramienta es necesario comprender y sab
 
 # Común
 ## Preguntas
-1.¿Qué impulso a que se desarrollase la idea de la gestión ágil?
+1. ¿Qué impulso a que se desarrollase la idea de la gestión ágil?
 
-2.¿Cómo definirías en conjunto que son los 12 principios del manifiesto ágil?
+2. ¿Cómo definirías en conjunto que son los 12 principios del manifiesto ágil?
 
-3.¿Tras haber leído/ estudiado las diferentes herramientas para usar scrum cual te parece la más importante a la hora de realizar un proyecto?
+3. ¿Tras haber leído/ estudiado las diferentes herramientas para usar scrum cual te parece la más importante a la hora de realizar un proyecto?
 
-4.¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
+4. ¿Con esta pequeña introducción seria ya capaz de realizar un proyecto usando las herramientas ya explicadas?
 
 ## Respuestas
 1. Durante la crisis del software en 1968 la organización de la OTAN puso de manifiesto la necesidad de cambiar la disciplina que se utilizaba en la gestión de los proyectos hasta entonces. Pero realmente cuando se da el verdadero impulso es en el 2001 con la reunión de un grupo de profesionales del software que acuñaron el termino "métodos agiles" para definir la nueva forma de trabajar en los proyectos de creación de software y promocionaron su aplicación en estos mediante la creación de unos postulados que ofrecían cambios que mejorarían el sector.
