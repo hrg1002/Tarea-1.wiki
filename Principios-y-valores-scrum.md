@@ -20,6 +20,7 @@ Sincronía entre equipos de un proyecto y sus productos adyacentes permite compa
 El producto final se basa en los conocimientos y eficiencia de los desarrolladores, por lo que la calidad del producto está intrínsicamente ligada a estos. 
 
 ## Diagrama conceptual 
+![Principios_ Lucidchart - Google Chrome sábado 08_04_2023 16_49_31](https://user-images.githubusercontent.com/126816745/230727772-d2d9380a-ecbf-4af1-928f-f2d6b75c59a6.png)
 
 # Valores 
 ## Resumen
