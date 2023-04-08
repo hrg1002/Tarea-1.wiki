@@ -4,19 +4,19 @@ Para el correcto desarrollo de un proyecto necesitamos unos valores y principios
 	El desarrollo de proyectos debe estructurarse en base de los siguientes principios.
 1.	Entrega de valor. 
 Realizar una entrega correctamente diseñada, cohesionada continuamente, por lo que se requiere colaboración continua del equipo.
-2.	Mejora continua
+2.	Mejora continua.
 El trabajo se realiza continuamente, adaptándolo con fin de mejorar el producto. Para ello los componentes del equipo deben corregir continuamente su trabajo si tienen la posibilidad de mejorar el proyecto.
-3.	Desarrollo iterativo e incremental
+3.	Desarrollo iterativo e incremental.
 El proyecto no sigue un proceso concreto de manera rígida, sino que se crea un prototipo básico al que se le añadirán cambios a lo largo del desarrollo del producto.
-4.	Ritmo de trabajo sostenible
+4.	Ritmo de trabajo sostenible.
 Seguir un ritmo adecuado para llegar al tiempo ideal, y así evitar retrasos y poder arreglar cualquier tipo de improviso.
-5.	Atención continua a la excelencia
+5.	Atención continua a la excelencia.
 Uso de técnicas que aseguran un producto excelente, incluyendo calidad de servicios, y detección y reparación de errores.
-6.	Operativa visible
+6.	Operativa visible.
 Dispersión eficaz y claro de información a todos los miembros del equipo. Permite monitorizar el producto y facilita la aportación de ideas.
-7.	Cadencia y sincronización global
+7.	Cadencia y sincronización global.
 Sincronía entre equipos de un proyecto y sus productos adyacentes permite compartir metas y coherencia en el producto final.
-8.	Personas sobre procesos
+8.	Personas sobre procesos.
 El producto final se basa en los conocimientos y eficiencia de los desarrolladores, por lo que la calidad del producto está intrínsicamente ligada a estos. 
 
 ## Diagrama conceptual 
