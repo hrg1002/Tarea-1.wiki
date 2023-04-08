@@ -35,6 +35,7 @@ Se denomina cultura de la empresa a la forma de dirigir y organizarse. Estas car
 El apoyo de la empresa a los trabajadores es crucial para fomentar una cultura positiva. Esto implica aportar los recursos necesarios.
 
 ## Diagrama conceptual 
+![Principios_ Lucidchart - Google Chrome sábado 08_04_2023 17_11_38](https://user-images.githubusercontent.com/126816745/230728817-4da02f75-7735-4dfd-9a53-5cc0200fcf6f.png)
 
 # Las personas y sus roles
 ## Resumen
