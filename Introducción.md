@@ -34,7 +34,7 @@ Finalmente se acuño el termino Scrum como un modelo de desarrollo ágil caracte
 Actualmente no existe forma de determinar lo que es un Scrum dado que este concepto esta en constante evolución aunque mantiene sus practicas originales.    
 
 ## Diagrama Conceptual
-"C:\Users\Mike\Desktop\manifiesto agil.png"
+https://lucid.app/documents/view/1bf5b6fe-ad9f-47de-962d-0e17e510277f
 # **Desmontando la gestión de proyectos**
 ## Resumen
 Desmontando la gestión de proyectos nace de la idea de mejorar la calidad y eficiencia de los proyectos, profundizando en las ideas que engloban este concepto. Existen tres conceptos y dos modelos de gestión, siendo ellos: el desarrollo, trabajo y conocimiento, además de gestión predictiva y gestión evolutiva. 
