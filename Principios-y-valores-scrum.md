@@ -49,6 +49,7 @@ Scrum máster asegura que el marco scrum funcione, controla las reuniones scrum 
 
 
 ## Diagrama conceptual 
+![Screenshot (2)](https://user-images.githubusercontent.com/126816745/230787030-743bef1e-e4be-4aa1-b910-1a3e56e28ab1.png)
 
 # Artefactos 
 ## Resumen
