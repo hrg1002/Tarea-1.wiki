@@ -15,6 +15,7 @@ Hay dos diferencias respecto a las responsabilidades:
 (2) Equipo: espíritu de colaboración y propósito común. Los desarrolladores se autogestionan para trabajar y responder de forma conjunta. No hay un gestor. Todos familiarizados con scrum.
 - __Scrum master:__ responsable del cumplimiento de las reglas del marco de scrum. Se asegura de que son entendidas por la organización y que se trabaja conforme a ellas. Responsabilidad moderar las reuniones de scrum diarias, gestionar las dificultades, solucionar los impedimentos...
 ## Diagrama conceptual 
+![Mind Map](https://user-images.githubusercontent.com/126702795/230793687-8c3e50b3-b967-4ce9-9d67-7af5584f069b.jpg)
 
 # Artefactos
 ## Resumen 
