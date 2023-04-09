@@ -9,32 +9,32 @@ Este procedimiento surge en 1968 cuando la OTAN decidió analizar los problemas 
 
 # **El Manifiesto Ágil**
 ## Resumen
-En 2001 se nombro y valoro como nueva forma de gestion los metodos agiles entre un grupo de profesionales del software los cuales pretendian encontrar una alternativa a los procesos de planificacion del software ya que los consideraban pesados, rigidos y malfuncionales. En dicha reunion se acordaron cuatro postulados y doce principios que definieron lo que actualmente se denomina manifiesto agil. 
+En 2001 se nombro y valoro como nueva forma de gestión los métodos agiles entre un grupo de profesionales del software los cuales pretendían encontrar una alternativa a los procesos de planificación del software ya que los consideraban pesados, rígidos y malfuncionales. En dicha reunión se acordaron cuatro postulados y doce principios que definieron lo que actualmente se denomina manifiesto ágil. 
 
-El primer postulado constaba de valorar mas a los individuos y su interaccion que a los procesos y las herramientas. Estaba considerado como el postulado base y el mas importante dado que el desarrollo agil tiene como principio que los procesos sean solo una ayuda y un soporte para guiar el trabajo creativo e innovador de las personas ya que su conocimiento son el verdadero pilar de esta forma de proceder.
-El segundo postulado proponia valorar mas el software que funciona que la documentacion exhaustiva es decir que la documentacion innecesaria se consideraba inutil dado que se propone partir de una base donde se usa como modelo un producto ya existente funcional y documentarse para completarlo solo lo suficiente para darle mas valor al software en si.
-El tercer postulado valoraba mas la colaboracion con el cliente que la negociacion contractual; es decir se da mas importancia al feedback con el cliente dado que es un proceso en constante cambio que definir un prodcuto final con requisitos cerrados donde no se le informa ni se le da implicacion al cliente en el proyecto.
-Y el cuarto postulado constaba de valorar mas la respuesta al cambio que el seguimiento de un plan ya que la gestion agil valora la anticipacion, la adaptacion y la capacidad de respuesta antes que la planificacion, el control y la capacidad de seguimiento.
+El primer postulado constaba de valorar mas a los individuos y su interacción que a los procesos y las herramientas. Estaba considerado como el postulado base y el mas importante dado que el desarrollo ágil tiene como principio que los procesos sean solo una ayuda y un soporte para guiar el trabajo creativo e innovador de las personas ya que su conocimiento son el verdadero pilar de esta forma de proceder.
+El segundo postulado proponía valorar mas el software que funciona que la documentación exhaustiva es decir que la documentación innecesaria se consideraba inútil dado que se propone partir de una base donde se usa como modelo un producto ya existente funcional y documentarse para completarlo solo lo suficiente para darle mas valor al software en si.
+El tercer postulado valoraba mas la colaboración con el cliente que la negociación contractual; es decir se da mas importancia al feedback con el cliente dado que es un proceso en constante cambio que definir un producto final con requisitos cerrados donde no se le informa ni se le da implicación al cliente en el proyecto.
+Y el cuarto postulado constaba de valorar mas la respuesta al cambio que el seguimiento de un plan ya que la gestión ágil valora la anticipación, la adaptación y la capacidad de respuesta antes que la planificación, el control y la capacidad de seguimiento.
 
 Los 12 principios del manifiesto frágil establecen que:
-La principal prioridad es satisfacer al cliente a traves de la entrega temprana y continua; 
+La principal prioridad es satisfacer al cliente a través de la entrega temprana y continua; 
 El cambio se prioriza como ventaja competitiva para el cliente dado que mejoran los procesos agiles; 
 Entregar frecuentemente software funcional en periodos breves; 
 Se debe trabajar de forma colaborativa y cotidiana entre todos los componentes del equipo; 
-Los proyectos se construyen en torno a los individuos motivados y creativos brindandoles apoyo, respaldo y confianza;
-La comunicion debe ser cara a cara debido a que es la forma mas eficiente y clara;
+Los proyectos se construyen en torno a los individuos motivados y creativos brindándoles apoyo, respaldo y confianza;
+La comunicación debe ser cara a cara debido a que es la forma mas eficiente y clara;
 El software que funciona es la principal medida del progreso;
 Todos los participantes del equipo deben mantener un ritmo constante e indefinido;
 Se prioriza la agilidad a la excelencia;
 La simplicidad en el trabajo es esencial;
 Los equipos que se autoorganizan producen mejores arquitecturas y diseños;
-El equipo se autoregula sobre su conducta y efectividad en intervalos regulares.
+El equipo se autorregula sobre su conducta y efectividad en intervalos regulares.
 
-Finalmente se acuño el termino Scrum como un modelo de desarrollo agil caracterizado por equipos autónomos y autogestionados que comparten conocimiento, una estrategia de desarrollo incremental, resultados basados en la calidad del resultado en el conocimiento de las personas y su creatividad, y por solapar las diferentes fases del desarrollo. Aunque el termino Scrum proviene del rugby para definir a un tipo de formacion; a nivel de desarrollo se empezo a usar en japon en los 80 para comparar su froma de trabajo con dicha formacion de rugby para posteriormente en el 95 aplicarse al software.
-Actualmente no existe forma de determinar lo que es un Scrum dado que este concepto esta en constante evolucion aunque mantiene sus practicas originales.    
+Finalmente se acuño el termino Scrum como un modelo de desarrollo ágil caracterizado por equipos autónomos y autogestionados que comparten conocimiento, una estrategia de desarrollo incremental, resultados basados en la calidad del resultado en el conocimiento de las personas y su creatividad, y por solapar las diferentes fases del desarrollo. Aunque el termino Scrum proviene del rugby para definir a un tipo de formación; a nivel de desarrollo se empezó a usar en Japón en los 80 para comparar su forma de trabajo con dicha formación de rugby para posteriormente en el 95 aplicarse al software.
+Actualmente no existe forma de determinar lo que es un Scrum dado que este concepto esta en constante evolución aunque mantiene sus practicas originales.    
 
 ## Diagrama Conceptual
-
+![](https://lucid.app/lucidchart/1bf5b6fe-ad9f-47de-962d-0e17e510277f/edit?viewport_loc=-367%2C-145%2C2446%2C1216%2C0_0&invitationId=inv_14d32d54-68c9-4acf-98b9-6ac637eb6280)
 # **Desmontando la gestión de proyectos**
 ## Resumen
 Desmontando la gestión de proyectos nace de la idea de mejorar la calidad y eficiencia de los proyectos, profundizando en las ideas que engloban este concepto. Existen tres conceptos y dos modelos de gestión, siendo ellos: el desarrollo, trabajo y conocimiento, además de gestión predictiva y gestión evolutiva. 
