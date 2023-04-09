@@ -33,6 +33,7 @@ También:
 - __Definition of Done:__ criterios para determinar si está terminada una parte del trabajo
 
 ## Diagrama conceptual 
+![Mind Map (1)](https://user-images.githubusercontent.com/126702795/230795217-d07a5fe0-8ed4-44b8-902a-49830898b988.jpg)
 
 # Eventos
 ## Resumen 
