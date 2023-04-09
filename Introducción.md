@@ -6,6 +6,8 @@ Este procedimiento surge en 1968 cuando la OTAN decidió analizar los problemas 
 
 
 ## Diagrama Conceptual
+![tipos de gestion](https://user-images.githubusercontent.com/127536606/230786473-98eb4355-87a6-4e11-b816-0312b6a7816e.png)
+
 
 # **El Manifiesto Ágil**
 ## Resumen
