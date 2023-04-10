@@ -115,3 +115,13 @@ La comunidad profesional aporta <<practicas>>, nosotros solo vamos a ver unas po
 ## Respuestas
 ## Glosario de términos 
 
+*Ritmo de trabajo sostenible*: Ritmo de trabajo que se debe mantener de una manera indefinida.
+Asertividad: Capacidad de defender tu trabajo o ajena de forma positiva.
+Autodisciplina: Exigencia que se tiene a uno mismo de forma voluntaria.
+Transparencia: Honestidad, no ocultar nada al equipo.
+Compromiso: Acuerdo formal al que llegan dos o más partes tras hacer ciertas concesiones cada una de ellas.
+Valor: Cualidad(es) aporta apreciación de algún tipo por una persona, organización, sociedad, etc.
+Product owner: Es el propietario del proyecto en realidad, el que dice que quiere y para cuando.
+Variabilidad: dispersión de los valores de una variable en una distribución teórica o en una muestra
+Incremento: Cuando hablamos de un incremento en este libro nos referimos a una issue realizada
+Issue: Significa tarea que están dentro de los milestones
