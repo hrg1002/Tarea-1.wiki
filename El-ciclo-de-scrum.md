@@ -61,7 +61,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 	En cuanto a la creación de un calendario de realización de tareas, se tiene en cuenta dos conceptos; tiempo ideal, y tiempo real.  Tiempo ideal se define como el tiempo que requiere el desarrollo del proyecto en condiciones óptimas. El tiempo real, como bien indica su nombre, es el tiempo realmente invertido en la realización del proyecto. Es importante entender la diferencia entre estos conceptos para evitar retrasos, o estrés adicional para realizar la meta indicada.
 ## Diagrama conceptual
 ![Untitled](https://user-images.githubusercontent.com/126705310/230991716-be73f678-9da6-4148-beb6-6b8c4880fadb.jpg)
-l 
+
 
 # Conjunto
 ## Preguntas
@@ -70,3 +70,4 @@ l
 3. ¿Cómo se va a realizar el trabajo seleccionado ?
 ## Respuestas
 ## Glosario de términos
+Gallina: 
