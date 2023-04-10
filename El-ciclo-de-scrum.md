@@ -2,7 +2,7 @@
 ## Resumen 
 Cuando hay un proyecto en desarrollo, las personas que intervienen pueden diferenciarse entre "__comprometidos__" (intervienen en la construcción del producto o servicio) e "__implicados__" (dirección, gerencia...). Esto se asimila a un cerdo y una gallina, donde el jamón implica estar comprometido y los huevos, sólo implicarse, por lo que los nombres de ambos animales son adoptados para llamar a las personas de un proyecto.
 ## Diagrama conceptual 
-![Untitled](https://user-images.githubusercontent.com/126702795/230792791-b3e63ad8-f887-4496-8682-34eecc39b29d.jpg)
+![Untitled (2)](https://user-images.githubusercontent.com/126702795/231003605-d63f7818-b47e-4861-95fc-8e508b9d3a7a.jpg)
 
 # Roles
 ## Resumen 
