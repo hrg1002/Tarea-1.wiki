@@ -59,7 +59,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 	Este tipo de medición ayuda a comprender la dificultad de la tarea, para cada miembro de desarrolladores. Por eso, lo ideal es que la persona que realizará la tarea sea la que estime el tiempo que requerirá dicha tarea. 
 	La velocidad será equivalente a la cantidad de trabajo hecho por el equipo por cada sprint. En caso de que el sprint dure mucho más que lo normal, la velocidad será cantidad de trabajo por unidad de tiempo.
 	En cuanto a la creación de un calendario de realización de tareas, se tiene en cuenta dos conceptos; tiempo ideal, y tiempo real.  Tiempo ideal se define como el tiempo que requiere el desarrollo del proyecto en condiciones óptimas. El tiempo real, como bien indica su nombre, es el tiempo realmente invertido en la realización del proyecto. Es importante entender la diferencia entre estos conceptos para evitar retrasos, o estrés adicional para realizar la meta indicada.
-## Diagrama conceptua
+## Diagrama conceptual
 ![Untitled](https://user-images.githubusercontent.com/126705310/230991716-be73f678-9da6-4148-beb6-6b8c4880fadb.jpg)
 l 
 
