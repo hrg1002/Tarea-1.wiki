@@ -49,6 +49,7 @@ En Scrum, existen prácticas y actividades que forman parte de la rutina de trab
  
 - __Retrospectiva del sprint:__ práctica de scrum que se realiza al final de cada sprint para reflexionar sobre la forma de trabajar del equipo scrum. Se identifican fortalezas y debilidades, y se planifican acciones de mejora. Es importante que participen todos los miembros del equipo, incluyendo al propietario de producto, y que se centren en el "cómo" se está trabajando en lugar del "qué" se está construyendo.
 ## Diagrama conceptual 
+![DIAGRAMA]("C:\Users\yasmi\Downloads\SOFTWARE (2).jpg")
 
 # Medición y estimación ágil
 ## Resumen 
