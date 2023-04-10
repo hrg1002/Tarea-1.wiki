@@ -70,4 +70,14 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 3. ¿Cómo se va a realizar el trabajo seleccionado ?
 ## Respuestas
 ## Glosario de términos
-Gallina: 
+- __Comprometido:__ intervienen directamente en la construcción del producto.
+- __Implicado:__ otras partes interesadas, tales como dirección, gerencia,
+comerciales, marketing...
+- __Desarrollador:__ desarrolla incremento de Sprint.
+- __Scrum Master:__ responsable del cumplimiento de las reglas.
+- __Pila del producto:__ registra y prioriza requisitos desde punto de vista del cliente.
+- __Pila del Sprint:__ refleja los requisitos desde el punto de vista de los desarrolladores
+-__Incremento:__ parte del producto que se produce en un Sprint en condiciones de entregar
+-__Sprint:__ periodo de tiempo acotado durante el que se incrementa el producto
+-__Scrum:__ reunión diaria breve para sincronizar y establecer el plan
+-__Puntos de historia:__ unidades relativas para estimar de forma ágil
