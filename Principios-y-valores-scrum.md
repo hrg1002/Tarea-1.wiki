@@ -68,6 +68,7 @@ INCREMENTO
 1. Una parte de producto terminada y lista para usarse al final de cada sprint permite comprobar si se genera valor.
 2. Se entregan los incrementos para ayudar a marcar el ritmo del avance.
 ## Diagrama conceptual 
+![48b3b262-6fa3-4393-84c5-064bfe62ef46](https://user-images.githubusercontent.com/126703844/230989843-7db377e7-4181-483f-bcab-5e177775cc84.jpg)
 
 # Eventos
 ## Resumen 
@@ -92,6 +93,8 @@ RETROSPECTIVA DEL SPRINT
 1.  Donde se analizan los métodos de trabajo empleados para decidir que mantener, modificar o eliminar.
 
 ## Diagrama conceptual 
+![b38e853e-cf8a-44bd-94a5-d952728f9e22](https://user-images.githubusercontent.com/126703844/230990168-b015065c-5a9e-4436-8798-140335001ee9.jpg)
+
 
 # Practicas para flexibilizar scrum 
 ## Resumen
@@ -108,6 +111,7 @@ La comunidad profesional aporta <<practicas>>, nosotros solo vamos a ver unas po
 10.	DIAGRAMAS PARA RETROSPECTIVAS: ESPINA DE PEZ ARBOL. Representa las relaciones causaefecto que actúan sobre un problema a analizar. Tras identificar el problema (eje central del diagrama), se enumeran en torno a él posibles causas que lo expliquen. Estos diagramas se suelen utilizar para alcanzar conclusiones positivas desde el análisis de una situación problemática.
 
 ## Diagrama conceptual 
+![image](https://user-images.githubusercontent.com/126703844/230990087-6c844cda-52e7-4798-b3ec-07bdc322467e.png)
 
 
 # Comunes 
