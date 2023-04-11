@@ -48,7 +48,8 @@ La ingeniera secuencial, presenta como finalidad resultados perceptibles.  Son p
 Gestión evolutiva, la finalidad que presenta es entregar lo antes posible un producto que sea viable, para ir mejorándolo de forma continua. Puede llevarse a cabo a través de la ingeniera concurrente, emplea recursos propios de la gestión ágil y se centra en la calidad de los procesos o la agilidad, que reduce las tareas administrativo-burocráticas, son propias de las empresas del conocimiento y se centra en el conocimiento táctico de las personas, la cultura y el talento. 
 
 ## Diagrama Conceptual
-![Principios](https://user-images.githubusercontent.com/126703142/231192891-3fd21eab-537f-4cad-acd3-890e3a0222ac.png)
+![Desmontando la gestión de proyectos](https://user-images.githubusercontent.com/126703142/231194103-2933f306-1537-4186-9003-1bc9071160cc.png)
+
 
 # **Diferenciando prácticas de principios y valores**
 ## Resumen
