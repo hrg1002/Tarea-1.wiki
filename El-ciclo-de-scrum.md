@@ -66,12 +66,14 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 # Conjunto
 ## Preguntas
 1. ¿Cuál de los tres artefactos expuestos es el más efectivo?
-2. ¿ Se podría suprimir la retrospectiva del sprint en los eventos?
+2. ¿En que consiste la retrospectiva del sprint en los eventos?
 3. ¿Qué funciones tiene el rol de desarrollador ?
 4. ¿Diferencia entre tiempo real y tiempo ideal ?
 5. ¿Quiénes participan en la revisión del sprint?
 ## Respuestas
 1. El más efectivo en este caso sería el incremento ya que su principal misión es indicarnos los resultados de cada sprint y el estado del producto que vamos a ofrecer al cliente, lo que nos permite saber si es correcto y cumple las condiciones que se requerían. Es una especie de herramienta que nos sirve para echar un vistazo final antes de entregar el producto final.
+
+2. Esta práctica consiste en el trabajo en equipo del scrum. En ella se identifican Se identifican fortalezas y debilidades para planificar una lista de mejoras. Es necesaria la participación de todos los miembros del equipo y propietario del producto, centrandose en el 'como' se trabaja y no el 'que' se esta construyendo.
 
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
