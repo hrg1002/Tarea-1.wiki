@@ -75,7 +75,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 
 2. Esta práctica consiste en el trabajo en equipo del scrum. En ella se identifican Se identifican fortalezas y debilidades para planificar una lista de mejoras. Es necesaria la participación de todos los miembros del equipo y propietario del producto, centrándose en el 'como' se trabaja y no el 'que' se esta construyendo.
 
-3. Su principal función es realizar incrementos de cada sprint, lo que se traduce a realizar el trabajo propuesto en cada uno de ellos, lo que son distintos pasos que nos llevarán a terminar el proyecto. Básicamente se encarga de que el proyecto avance, y aunque son multifuncionales, suelen especializarse en un área concreta. Están familiarizados con scrum y lo utilizan.
+3. Su principal función es realizar incrementos de cada sprint, lo que se traduce a realizar el trabajo propuesto en cada uno de ellos, lo que son distintos pasos que nos llevarán a terminar el proyecto. Básicamente se encarga de que el proyecto avance, y aunque son multifuncionales, suelen especializarse en un área concreta. Están familiarizados con scrum y lo utilizan para cerciorarse del avance y como seguimiento.
 
 4. El tiempo real es el que se invierte realmente en el proyecto mientras que el tiempo ideal es el que se estima tardar en condiciones óptimas. 
 
