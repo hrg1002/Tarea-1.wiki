@@ -71,6 +71,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 4. ¿Diferencia entre tiempo real y tiempo ideal ?
 5. ¿Quiénes participan en la revisión del sprint?
 ## Respuestas
+1. EL más efectivo en este caso sería el incremento ya que su principal misión es indicarnos los resultados de cada sprint y el estado del producto que vamos a ofrecer al cliente, lo que nos permite saber si es correcto y cumple las condiciones que se requerían. Es una especie de herramienta que nos sirve para echar un vistazo final antes de entregar el producto final
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
 - __Implicado:__ otras partes interesadas, tales como dirección, gerencia,
