@@ -124,6 +124,13 @@ La comunidad profesional aporta <<practicas>>, nosotros solo vamos a ver unas po
 5. ¿El desarrollo iterativo e incremental, se clasifica como principio, o como valor?
 
 ## Respuestas
+
+1. Se entiende como entrega temprana y continua de valor al cliente, para lo que es necesario que éste colabore con el equipo y se comporta y comprenda su visión.
+2. Estimación sin puntos de historia, estimación en la pared y KANBAN.
+3. En el eje x se representan los días del sprint.
+4. Alcanzar un ritmo de trabajo que evite la Ley de Parkinson y la presión al descubrir los retrasos demasiado tarde.
+5. Principios.
+
 ## Glosario de términos 
 
 **Ritmo de trabajo sostenible**: Ritmo de trabajo que se debe mantener de una manera indefinida.
