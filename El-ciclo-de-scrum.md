@@ -77,6 +77,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 
 3. Su principal función es realizar incrementos de cada sprint, lo que se traduce a realizar el trabajo propuesto en cada uno de ellos, lo que son distintos pasos que nos llevarán a terminar el proyecto. Básicamente se encarga de que el proyecto avance, y aunque son multifuncionales, suelen especializarse en un área concreta. Están familiarizados con scrum y lo utilizan
 
+
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
 - __Implicado:__ otras partes interesadas, tales como dirección, gerencia,
