@@ -73,7 +73,9 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 ## Respuestas
 1. El más efectivo en este caso sería el incremento ya que su principal misión es indicarnos los resultados de cada sprint y el estado del producto que vamos a ofrecer al cliente, lo que nos permite saber si es correcto y cumple las condiciones que se requerían. Es una especie de herramienta que nos sirve para echar un vistazo final antes de entregar el producto final.
 
-2. Esta práctica consiste en el trabajo en equipo del scrum. En ella se identifican Se identifican fortalezas y debilidades para planificar una lista de mejoras. Es necesaria la participación de todos los miembros del equipo y propietario del producto, centrandose en el 'como' se trabaja y no el 'que' se esta construyendo.
+2. Esta práctica consiste en el trabajo en equipo del scrum. En ella se identifican Se identifican fortalezas y debilidades para planificar una lista de mejoras. Es necesaria la participación de todos los miembros del equipo y propietario del producto, centrándose en el 'como' se trabaja y no el 'que' se esta construyendo.
+
+3. Su principal función es realizar incrementos de cada sprint, lo que se traduce a realizar el trabajo propuesto en cada uno de ellos, lo que son distintos pasos que nos llevarán a terminar el proyecto. Básicamente se encarga de que el proyecto avance, y aunque son multifuncionales, suelen especializarse en un área concreta. Están familiarizados con scrum y lo utilizan
 
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
