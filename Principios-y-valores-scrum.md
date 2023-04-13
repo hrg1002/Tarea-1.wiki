@@ -116,6 +116,13 @@ La comunidad profesional aporta <<practicas>>, nosotros solo vamos a ver unas po
 
 # Comunes 
 ## Preguntas
+
+1. ¿Qué se entiende por entrega de valor?
+2. Indique tres prácticas para flexibilizar scrum.
+3. ¿Qué representa el eje x en el gráfico burn down?
+4. Defina ritmo de trabajo sostenible.
+5. ¿El desarrollo iterativo e incremental, se clasifica como principio, o como valor?
+
 ## Respuestas
 ## Glosario de términos 
 
