@@ -68,6 +68,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 1. ¿Cuál de los tres artefactos expuestos es el más efectivo?
 2. ¿ Se podría suprimir la retrospectiva del sprint en los eventos?
 3. ¿Cómo se va a realizar el trabajo seleccionado ?
+4. ¿Diferencia entre tiempo real y tiempo ideal ?
 ## Respuestas
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
