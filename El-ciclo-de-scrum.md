@@ -69,6 +69,7 @@ Para medir el tiempo se necesitan unidades y criterios de cuantificación, gener
 2. ¿ Se podría suprimir la retrospectiva del sprint en los eventos?
 3. ¿Qué funciones tiene el rol de desarrollador ?
 4. ¿Diferencia entre tiempo real y tiempo ideal ?
+5. ¿Quiénes participan en la revisión del sprint?
 ## Respuestas
 ## Glosario de términos
 - __Comprometido:__ intervienen directamente en la construcción del producto.
